@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# RapidMiner / Altair AI Studio temporary files
+*.log
+.RapidMiner/
+
+# Mendix local build & deployment artifacts
+mendix/**/deployment/
+mendix/**/releases/
+mendix/**/.mendix-cache/
+*.mpr.bak
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
