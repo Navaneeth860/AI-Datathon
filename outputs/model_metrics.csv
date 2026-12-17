@@ -1,0 +1,6 @@
+model,rows,pos_count,neg_count,accuracy,auc,precision_class_1,recall_class_1,f1_class_1,brier_score
+Logistic Regression,32409,7088,25321,0.8569,0.8693,0.6701,0.6807,0.6754,0.1022
+Random Forest,32409,7088,25321,0.9287,0.9116,0.9714,0.6944,0.8099,0.0689
+Gradient Boosted Trees,32409,7088,25321,0.9326,0.9437,0.9254,0.7525,0.8301,0.0533
+Explanation Tree (depth 4),32409,7088,25321,0.8546,0.8352,0.6898,0.6093,0.6471,0.1102
+GBT (no grade & int_rate),32409,7088,25321,0.8821,0.8981,0.7739,0.651,0.7071,0.0837

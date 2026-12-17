@@ -1,0 +1,4 @@
+tier,total,actual_defaults,actual_non_defaults,default_pct
+Approve (p < 0.15),23560,1092,22468,4.63
+Reject (p >= 0.50),5246,5128,118,97.75
+Review (0.15 <= p < 0.50),3603,868,2735,24.09

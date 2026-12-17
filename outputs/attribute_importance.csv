@@ -1,0 +1,12 @@
+"Attribute","Weight"
+"loan_percent_income",1.0
+"loan_grade",0.9955854917793274
+"loan_int_rate",0.6363146858925379
+"person_income",0.43669686560766596
+"person_home_ownership",0.405768612896474
+"cb_person_default_on_file",0.19031687046256285
+"loan_intent",0.10419343949716009
+"loan_amnt",0.07636667141826389
+"person_emp_length",0.04851351801462583
+"person_age",0.006571038103465572
+"cb_person_cred_hist_length",0.0

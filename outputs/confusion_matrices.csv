@@ -1,0 +1,6 @@
+model,tn,fp,fn,tp
+Logistic Regression,22946,2375,2263,4825
+Random Forest,25176,145,2166,4922
+Gradient Boosted Trees,24891,430,1754,5334
+Explanation Tree (depth 4),23379,1942,2769,4319
+GBT (no grade & int_rate),23973,1348,2474,4614
